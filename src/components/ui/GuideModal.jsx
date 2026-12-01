@@ -4,6 +4,7 @@ import { useRef, useState } from "react";
 import Icon from "@/components/ui/Icon";
 import { site } from "@/data/site";
 import { openModal } from "@/lib/openModal";
+import { trackEvent } from "@/lib/analytics";
 
 export const guideTitle = "Így ajánljon téged is a ChatGPT";
 export const guideSubtitle = "6 lépés, hogy bekerülj a top 3 közé";
@@ -60,6 +61,7 @@ export default function GuideModal({ industry = "", city = "", question = "", cl
       }
       setUrl(href);
       download(href);
+      trackEvent("Útmutató letöltés");
     } catch {
       setError("Hiba történt, próbáld újra.");
     } finally {

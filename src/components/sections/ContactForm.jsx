@@ -3,6 +3,7 @@
 import { useRef, useState } from "react";
 import Icon from "@/components/ui/Icon";
 import { site } from "@/data/site";
+import { trackEvent } from "@/lib/analytics";
 
 const input =
   "w-full rounded-xl border border-paper/10 bg-paper/[0.04] px-4 py-3.5 text-base text-paper placeholder:text-paper/45 outline-none transition focus:border-accent focus:bg-paper/[0.07] disabled:opacity-40";
@@ -154,7 +155,10 @@ export default function ContactForm() {
         }),
       });
       const data = await res.json();
-      if (data.success) setSubmitted(true);
+      if (data.success) {
+        setSubmitted(true);
+        trackEvent("Árajánlat-kérés");
+      }
       else setError("Hiba történt, próbáld újra.");
     } catch {
       setError("Hiba történt, próbáld újra.");

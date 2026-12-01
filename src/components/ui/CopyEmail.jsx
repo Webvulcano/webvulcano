@@ -3,6 +3,7 @@
 import { useState } from "react";
 import Icon from "@/components/ui/Icon";
 import { site } from "@/data/site";
+import { trackEvent } from "@/lib/analytics";
 
 // Email-cím gomb: kattintásra vágólapra másol (fallback: mailto), „Kimásolva” buborékkal.
 export default function CopyEmail({ icon = true, className = "text-base" }) {
@@ -30,6 +31,7 @@ export default function CopyEmail({ icon = true, className = "text-base" }) {
       window.location.href = `mailto:${site.email}`;
       return;
     }
+    trackEvent("Email");
     setCopied(true);
     setTimeout(() => setCopied(false), 2000);
   }
