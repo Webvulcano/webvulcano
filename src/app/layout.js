@@ -5,6 +5,7 @@ import "./globals.css";
 import Nav from "@/components/sections/Nav";
 import Footer from "@/components/sections/Footer";
 import HashLinkScroll from "@/components/ui/HashLinkScroll";
+import ClickTracker from "@/components/analytics/ClickTracker";
 import JsonLd from "@/components/ui/JsonLd";
 import { site } from "@/data/site";
 import { theme, themes } from "@/data/theme";
@@ -73,6 +74,7 @@ export default function RootLayout({ children }) {
         <Footer />
         <HashLinkScroll />
         <Analytics />
+        <ClickTracker />
         <SpeedInsights />
       </body>
     </html>
