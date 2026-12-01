@@ -5,6 +5,7 @@ import Icon from "@/components/ui/Icon";
 import { booking, bookableDays, todayBudapest } from "@/data/booking";
 import { site } from "@/data/site";
 import { openModal } from "@/lib/openModal";
+import { trackEvent } from "@/lib/analytics";
 
 const input =
   "w-full rounded-xl border border-paper/10 bg-paper/[0.04] px-4 py-3 text-base text-paper placeholder:text-paper/40 outline-none transition focus:border-accent focus:bg-paper/[0.07]";
@@ -133,7 +134,10 @@ export default function BookingModal({ className = "", label = "Időpontot fogla
         body: JSON.stringify({ name, email, message, date, time }),
       });
       const data = await res.json();
-      if (data.success) setDone(true);
+      if (data.success) {
+        setDone(true);
+        trackEvent("Időpontfoglalás");
+      }
       else if (data.error === "taken") {
         setError("Ezt az időpontot közben lefoglalták, válassz másikat.");
         pickDay(date);
