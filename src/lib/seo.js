@@ -59,7 +59,6 @@ export function businessSchema() {
     email: site.email,
     // E.164 (szóköz nélkül): +36309041618
     telephone: site.phone.replace(/\s/g, ""),
-    priceRange: "120 000–450 000 Ft",
     address: { "@type": "PostalAddress", addressLocality: site.location, addressCountry: "HU" },
     areaServed: { "@type": "City", name: site.location },
     founder: { "@type": "Person", name: site.owner },
@@ -93,26 +92,6 @@ export function webPageSchema({ path, name, description, dateModified }) {
     isPartOf: { "@id": `${site.url}/#website` },
     about: { "@id": businessId },
     author: { "@type": "Person", name: site.owner },
-  };
-}
-
-// Csomagok árakkal. items: a content.js `pricing` tömbje (offer: { price } | { minPrice } | { maxPrice }, Ft).
-export function offerCatalogSchema({ path, name, items }) {
-  return {
-    "@context": "https://schema.org",
-    "@type": "OfferCatalog",
-    "@id": `${abs(path)}#csomagok`,
-    name,
-    itemListElement: items.map((p) => ({
-      "@type": "Offer",
-      name: p.name,
-      description: p.text,
-      priceCurrency: "HUF",
-      ...(p.offer.price
-        ? { price: p.offer.price }
-        : { priceSpecification: { "@type": "PriceSpecification", priceCurrency: "HUF", ...p.offer } }),
-      seller: { "@id": businessId },
-    })),
   };
 }
 

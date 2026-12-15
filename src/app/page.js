@@ -10,7 +10,6 @@ import Services from "@/components/sections/Services";
 import Projects from "@/components/sections/Projects";
 import Process from "@/components/sections/Process";
 import Testimonials from "@/components/sections/Testimonials";
-import Pricing from "@/components/sections/Pricing";
 import Faq from "@/components/sections/Faq";
 import ContactForm from "@/components/sections/ContactForm";
 import JsonLd from "@/components/ui/JsonLd";
@@ -39,7 +38,6 @@ export default function Home() {
           <Projects />
           <Process />
           <Testimonials />
-          {/* <Pricing /> */}
           <Faq />
           <ContactForm />
         </div>

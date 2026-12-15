@@ -96,10 +96,10 @@ export const steps = [
     lead: "Ha tetszik az irány, fix, átlátható árajánlatot kapsz. Pontosan látod, mit tartalmaz – és azt is, mit nem.",
     outputsTitle: ["Fix ár,", "apró betű nélkül."],
     outputs: [
-      `Fix ár a leírt tartalomra, jellemzően 120 és 200${NB}ezer${NB}Ft között`,
+      "Fix ár a leírt tartalomra",
       "Pontos lista arról, mit tartalmaz az oldal",
       "Ütemezés: mikor mi készül el",
-      `Karbantartás: 15${NB}000${NB}Ft/hó, az első 3${NB}hónap díjmentes`,
+      `Karbantartás: az első 3${NB}hónap díjmentes`,
     ],
     details: [
       {
@@ -119,7 +119,7 @@ export const steps = [
       {
         titleLines: ["Utána sem", "maradsz egyedül"],
         paragraphs: [
-          `A karbantartás havi 15${NB}ezer${NB}Ft, és az első 3${NB}hónap díjmentes. Ebben benne van a hosting, a frissítések, a kisebb módosítások, a Google Cégprofilod gondozása és egy havi jelentés.`,
+          `Az első 3${NB}hónap karbantartása díjmentes. Ebben benne van a hosting, a frissítések, a kisebb módosítások, a Google Cégprofilod gondozása és egy havi jelentés.`,
           "Ha később nagyobb bővítés kell – új aloldal, új funkció –, arra külön, szintén fix ajánlatot adok.",
         ],
       },
@@ -180,7 +180,7 @@ export const steps = [
       "Google Cégprofil átnézése és rendbetétele",
       "Terv, hogyan szerezz több Google-értékelést",
       "Hosting, frissítések, kisebb módosítások",
-      `3${NB}hónap díjmentes karbantartás, utána 15${NB}000${NB}Ft/hó`,
+      `3${NB}hónap díjmentes karbantartás`,
     ],
     details: [
       {
@@ -207,7 +207,7 @@ export const steps = [
       {
         titleLines: ["Folyamatos", "karbantartás"],
         paragraphs: [
-          `Az első 3${NB}hónap karbantartása díjmentes, utána havi 15${NB}ezer${NB}Ft. Ebben benne vannak a frissítések és a kisebb módosítások (például a nyitvatartás, az árak vagy a képek cseréje), a Google Cégprofilod gondozása, és minden hónapban kapsz egy rövid jelentést: hány látogatód volt, és hányan kerestek meg.`,
+          `Az első 3${NB}hónap karbantartása díjmentes. Ebben benne vannak a frissítések és a kisebb módosítások (például a nyitvatartás, az árak vagy a képek cseréje), a Google Cégprofilod gondozása, és minden hónapban kapsz egy rövid jelentést: hány látogatód volt, és hányan kerestek meg.`,
           "Nem hagylak magadra az átadás után: ha valami változik a vállalkozásodban, az oldalad is követi.",
         ],
       },

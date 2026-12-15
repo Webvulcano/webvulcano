@@ -1,4 +1,3 @@
-import { pricingPath, pricingUpdated } from "@/data/pricingPage";
 import { site } from "@/data/site";
 import { steps, stepPath } from "@/data/steps";
 
@@ -16,12 +15,6 @@ const updated = {
 export default function sitemap() {
   return [
     { url: site.url, lastModified: updated.home, changeFrequency: "weekly", priority: 1 },
-    {
-      url: `${site.url}${pricingPath}`,
-      lastModified: pricingUpdated.iso,
-      changeFrequency: "monthly",
-      priority: 0.9,
-    },
     { url: `${site.url}/pagespeed-teszt`, lastModified: updated.pagespeed, changeFrequency: "monthly", priority: 0.7 },
     ...["ertekeles", "hideg-email", "ticketing"].map((slug) => ({
       url: `${site.url}/munkaim/${slug}`,
