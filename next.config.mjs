@@ -38,6 +38,7 @@ const nextConfig = {
       },
       { source: "/projektek", destination: "/#munkaim", permanent: true },
       { source: "/weboldal-keszites-arak", destination: "/", permanent: true },
+      { source: "/folyamat/ingyen-vazlat", destination: "/#folyamat", permanent: true },
       { source: "/projektek/:path*", destination: "/#munkaim", permanent: true },
     ];
   },

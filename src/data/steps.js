@@ -1,4 +1,4 @@
-// A folyamat 5 lépése — a főoldali Folyamat szekció és a /folyamat/[slug] aloldalak közös forrása.
+// A folyamat 4 lépése — a főoldali Folyamat szekció és a /folyamat/[slug] aloldalak közös forrása.
 // Csak valós állítások (brand-context + eddigi copy): nincs kitalált határidő, körszám, ügyfélportál.
 // titleLines / outputsTitle: kézi sortörés a görgetésre feltöltődő címekhez (ScrollFill).
 
@@ -14,7 +14,7 @@ export const steps = [
     description:
       "Az első lépés: pár kérdés a vállalkozásodról. Két perc kitölteni, és 24 órán belül személyesen visszajelzek.",
     lead: `Minden jó weboldal néhány jó kérdéssel kezdődik. Két perc az űrlapon, és már tudom, kinek, miért és mit építünk – 24${NB}órán belül személyesen visszajelzek.`,
-    outputsTitle: ["Tiszta kiindulás", "a vázlathoz."],
+    outputsTitle: ["Tiszta", "kiindulás."],
     outputs: [
       "Rögzített cél: mit kell elérnie az oldalnak – hívás, foglalás vagy üzenet",
       "Kép a vállalkozásodról és arról, kik az ügyfeleid",
@@ -25,8 +25,8 @@ export const steps = [
       {
         titleLines: ["Rövid űrlap,", "nem kérdőív"],
         paragraphs: [
-          "Csak azt kérdezem, ami a vázlathoz tényleg kell: mivel foglalkozol, kik az ügyfeleid, és mit szeretnél, hogy a weboldal elérjen. Nem kell hozzá időpont, sem hosszú egyeztetés.",
-          "Ha van már anyagod – logó, képek, régi szövegek –, azt is jelezheted, de nem feltétel. Ami hiányzik, azt a vázlatnál együtt pótoljuk.",
+          "Csak azt kérdezem, ami tényleg kell: mivel foglalkozol, kik az ügyfeleid, és mit szeretnél, hogy a weboldal elérjen. Nem kell hozzá időpont, sem hosszú egyeztetés.",
+          "Ha van már anyagod – logó, képek, régi szövegek –, azt is jelezheted, de nem feltétel. Ami hiányzik, azt együtt pótoljuk.",
         ],
       },
       {
@@ -46,67 +46,25 @@ export const steps = [
     ],
   },
   {
-    slug: "ingyen-vazlat",
-    title: "Díjmentes vázlat",
-    short:
-      "Elkészítem az oldalad első vázlatát. Így már azelőtt látod, mit kapsz, hogy bármit fizetnél.",
-    teaser: "Látod az oldalad első vázlatát, mielőtt bármit fizetnél.",
-    description:
-      "Mielőtt bármit fizetnél, látod a weboldalad első vázlatát: szerkezet, szövegjavaslat, vizuális irány. Nem kötelez semmire.",
-    lead: "Mielőtt bármit fizetnél, látod az oldalad első vázlatát. Így nem zsákbamacskát veszel: pontosan tudod, mire mondasz igent.",
-    outputsTitle: ["Látod,", "mielőtt fizetnél."],
-    outputs: [
-      "Az oldal szerkezete: milyen szekciók, milyen sorrendben",
-      "Első szövegjavaslat a fő részekre: cím, ajánlat, cselekvésre ösztönzés",
-      "Vizuális irány: színek, betűk, hangulat",
-      "Semmilyen kötelezettség – csak megnézed",
-    ],
-    details: [
-      {
-        titleLines: ["Szerkezet, ami", "a döntést segíti"],
-        paragraphs: [
-          "A szekciók sorrendje azt követi, ahogy az ügyfeled dönt: mit csinálsz, miért bízhat benned, mennyibe kerül, és hogyan ér el téged.",
-          "Minden résznek egy dolga van: közelebb vinni a látogatót ahhoz, hogy felhívjon vagy írjon neked.",
-        ],
-      },
-      {
-        titleLines: ["Szavak, amik", "hívást hoznak"],
-        paragraphs: [
-          "A jó szöveg nem díszítés. Az ügyfeled nyelvén szól, és megválaszolja a kérdéseit, mielőtt feltenné őket.",
-          "A vázlatban már valódi címeket és ajánlatot látsz – nem „lorem ipsumot” –, így azt is el tudod dönteni, hogy a mondanivaló stimmel-e.",
-        ],
-      },
-      {
-        titleLines: ["Döntés", "nyomás nélkül"],
-        paragraphs: [
-          "Ha tetszik az irány, küldök rá árajánlatot. Ha nem, nincs vele több dolgod – nem kell magyarázkodnod.",
-          "Ha valamin változtatnál, szólj bátran: a vázlat pont arra való, hogy a módosítások még az árajánlat előtt kiderüljenek.",
-        ],
-      },
-    ],
-  },
-  {
     slug: "arajanlat",
     title: "Árajánlat",
     short:
-      "Ha tetszik az irány, küldök egy átlátható, fix árajánlatot. Nincs rejtett költség, nincs apró betű.",
-    teaser: "Fix, átlátható ár – pontosan látod, mit tartalmaz.",
+      "Írásos árajánlatot küldök: mit tartalmaz az oldal, és mikor készül el.",
+    teaser: "Írásban látod, mit tartalmaz az oldal, és mikor készül el.",
     description:
-      "Fix, átlátható árajánlat: pontos tartalom, ütemezés, karbantartás. Nincs rejtett költség, nincs apró betű.",
-    lead: "Ha tetszik az irány, fix, átlátható árajánlatot kapsz. Pontosan látod, mit tartalmaz – és azt is, mit nem.",
-    outputsTitle: ["Fix ár,", "apró betű nélkül."],
+      "Írásos árajánlat: pontos tartalom, ütemezés, karbantartás.",
+    lead: "Írásos árajánlatot kapsz. Pontosan látod, mit tartalmaz – és azt is, mit nem.",
+    outputsTitle: ["Minden", "írásban."],
     outputs: [
-      "Fix ár a leírt tartalomra",
       "Pontos lista arról, mit tartalmaz az oldal",
       "Ütemezés: mikor mi készül el",
-      `Karbantartás: az első 3${NB}hónap díjmentes`,
+      "Mit tartalmaz a karbantartás",
     ],
     details: [
       {
-        titleLines: ["Nincs", "apró betű"],
+        titleLines: ["Pontosan tudod,", "mit kapsz"],
         paragraphs: [
           "Az ajánlatban benne van, milyen részekből áll az oldal, milyen funkciókat kap, és ki írja a szövegeket. Ami nincs benne, azt is leírom.",
-          "Így nem ér meglepetés a végén: az az ár, amit az elején látsz.",
         ],
       },
       {
@@ -119,8 +77,8 @@ export const steps = [
       {
         titleLines: ["Utána sem", "maradsz egyedül"],
         paragraphs: [
-          `Az első 3${NB}hónap karbantartása díjmentes. Ebben benne van a hosting, a frissítések, a kisebb módosítások, a Google Cégprofilod gondozása és egy havi jelentés.`,
-          "Ha később nagyobb bővítés kell – új aloldal, új funkció –, arra külön, szintén fix ajánlatot adok.",
+          "A karbantartásban benne van a hosting, a frissítések, a kisebb módosítások, a Google Cégprofilod gondozása és egy havi jelentés.",
+          "Ha később nagyobb bővítés kell – új aloldal, új funkció –, arra külön ajánlatot adok.",
         ],
       },
     ],
@@ -145,7 +103,7 @@ export const steps = [
       {
         titleLines: ["A te ügyfeled", "nyelvén"],
         paragraphs: [
-          "A szövegeket én írom, a vázlatnál egyeztetett irány alapján. Nem szakszavakkal, hanem úgy, ahogy az ügyfeled keres és gondolkodik.",
+          "A szövegeket én írom, az együtt egyeztetett irány alapján. Nem szakszavakkal, hanem úgy, ahogy az ügyfeled keres és gondolkodik.",
           "Minden cím és gomb egy kérdésre felel: miért nálad, és miért most vegye fel veled a kapcsolatot.",
         ],
       },
@@ -168,10 +126,10 @@ export const steps = [
   {
     slug: "elesites-karbantartas",
     title: "Élesítés és karbantartás",
-    short: `Élesítjük az oldalt, bekötöm az analyticset, és onnantól figyelem. Átnézzük a Google Cégprofilodat, és megnézzük, hogyan szerezhetnél több értékelést. Az első 3${NB}hónap karbantartása díjmentes.`,
+    short: `Élesítjük az oldalt, bekötöm az analyticset, és onnantól figyelem. Átnézzük a Google Cégprofilodat, és megnézzük, hogyan szerezhetnél több értékelést.`,
     teaser: "Élő oldal, csatolt analytics – és nem maradsz magadra.",
     description:
-      "Élesítés, csatolt analytics és folyamatos karbantartás. Számokban látod, mit hoz a weboldalad. Az első 3 hónap díjmentes.",
+      "Élesítés, csatolt analytics és folyamatos karbantartás. Számokban látod, mit hoz a weboldalad.",
     lead: "Élesítjük az oldalt, bekötöm az analyticset, és onnantól figyelem. Számokban látod, mit hoz a weboldalad.",
     outputsTitle: ["Számokban látod,", "mit hoz."],
     outputs: [
@@ -180,7 +138,6 @@ export const steps = [
       "Google Cégprofil átnézése és rendbetétele",
       "Terv, hogyan szerezz több Google-értékelést",
       "Hosting, frissítések, kisebb módosítások",
-      `3${NB}hónap díjmentes karbantartás`,
     ],
     details: [
       {
@@ -207,7 +164,7 @@ export const steps = [
       {
         titleLines: ["Folyamatos", "karbantartás"],
         paragraphs: [
-          `Az első 3${NB}hónap karbantartása díjmentes. Ebben benne vannak a frissítések és a kisebb módosítások (például a nyitvatartás, az árak vagy a képek cseréje), a Google Cégprofilod gondozása, és minden hónapban kapsz egy rövid jelentést: hány látogatód volt, és hányan kerestek meg.`,
+          `A karbantartásban benne vannak a frissítések és a kisebb módosítások (például a nyitvatartás, az árak vagy a képek cseréje), a Google Cégprofilod gondozása, és minden hónapban kapsz egy rövid jelentést: hány látogatód volt, és hányan kerestek meg.`,
           "Nem hagylak magadra az átadás után: ha valami változik a vállalkozásodban, az oldalad is követi.",
         ],
       },

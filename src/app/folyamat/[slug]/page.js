@@ -10,7 +10,7 @@ import JsonLd from "@/components/ui/JsonLd";
 import { getStep, slugify, stepPath, steps } from "@/data/steps";
 import { breadcrumbSchema, pageMeta } from "@/lib/seo";
 
-// Csak az 5 ismert lépés létezik — minden más slug 404.
+// Csak a 4 ismert lépés létezik — minden más slug 404.
 export const dynamicParams = false;
 
 export function generateStaticParams() {

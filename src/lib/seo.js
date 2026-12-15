@@ -55,7 +55,7 @@ export function businessSchema() {
     logo: abs("/brand/logo.webp"),
     image: abs("/opengraph-image.jpg"),
     description:
-      "Egyedi, gyors weboldal budapesti vállalkozásoknak, Google- és AI-keresésre felkészítve. Díjmentes vázlat, átlátható ár, minden mérve.",
+      "Egyedi, gyors weboldal budapesti vállalkozásoknak, Google- és AI-keresésre felkészítve, minden mérve.",
     email: site.email,
     // E.164 (szóköz nélkül): +36309041618
     telephone: site.phone.replace(/\s/g, ""),

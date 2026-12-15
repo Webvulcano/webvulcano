@@ -205,13 +205,13 @@ export const inbox = [
 ];
 
 export const followup =
-  "Szia Gábor! Csak ránéztem, eljutott-e hozzád a múltkori levelem. Ha érdekel, szívesen megmutatok egy díjmentes vázlatot.";
+  "Szia Gábor! Csak ránéztem, eljutott-e hozzád a múltkori levelem. Ha érdekel, szívesen megmutatom, mit javítanék rajta.";
 
 export const notify = {
   title: "Új érdeklődő: Napfény Fogászat",
   reply: "„Érdekel, mennyibe kerülne egy új oldal?”",
   draft:
-    "Szia Anna! Köszönöm a választ! Egy ilyen oldal nálam fix áron készül, és az első vázlatot díjmentesen megmutatom. Mikor lenne jó egy 15 perces hívás a héten?",
+    "Szia Anna! Köszönöm a választ! Szívesen megmutatom, hogyan nézne ki nálam. Mikor lenne jó egy 15 perces hívás a héten?",
 };
 
 // Az utolsó lépés összefoglalója.

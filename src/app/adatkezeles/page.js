@@ -12,10 +12,10 @@ const { legal } = site;
 // Adatkezelések célonként (GDPR 13. cikk): adatok, cél, jogalap, időtartam.
 const purposes = [
   {
-    title: "Kapcsolatfelvétel és díjmentes vázlat kérése",
+    title: "Kapcsolatfelvétel és árajánlat kérése",
     rows: [
       ["Adatok", "Név, email cím, telefonszám (nem kötelező), weboldalad címe (nem kötelező), a vállalkozásod és céljaid leírása."],
-      ["Cél", "A díjmentes weboldal-vázlat és az árajánlat elkészítése, kapcsolattartás a megkereséssel kapcsolatban."],
+      ["Cél", "Az árajánlat elkészítése, kapcsolattartás a megkereséssel kapcsolatban."],
       ["Jogalap", "Szerződéskötést megelőző lépések a kérésedre (GDPR 6. cikk (1) b) pont)."],
       ["Időtartam", "A megkeresés lezárásától számított legfeljebb 1 év, vagy a törlési kérésedig."],
     ],

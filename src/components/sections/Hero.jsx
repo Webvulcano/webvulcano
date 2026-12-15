@@ -1,4 +1,3 @@
-import Image from "next/image";
 import Accent from "@/components/ui/Accent";
 import Button from "@/components/ui/Button";
 import Icon from "@/components/ui/Icon";
@@ -21,16 +20,10 @@ const features = [
   { icon: "laurel", label: "Automatikus értékelésszerzés" },
 ];
 
-const thumbs = [
-  "/projects/mik-eloteto/mikeloteto_1.webp",
-  "/projects/stillsoulproduction/still_1.webp",
-  "/projects/cold-email-sender/email-sender1.webp",
-];
-
 // Sticky hero: a külső wrapper 200svh magas, -100svh margóval — a következő
 // (sötét) szekció így „rácsúszik” a kitűzött hero-ra (desktopon).
 // Mobilon (<lg): cím fent balra, portré középen alul (abszolút), CTA alul középen a portré előtt;
-// a feature-pill-ek és a „díjmentes vázlat” sor mobilon rejtve.
+// a feature-pill-ek mobilon rejtve.
 export default function Hero() {
   return (
     <div id="top" className="relative bg-canvas lg:mb-[-100svh] lg:h-[200svh]">
@@ -85,25 +78,6 @@ export default function Hero() {
                 <Icon name="arrow" className="size-4" strokeWidth={2} />
               </Button>
 
-              <div className="flex items-center gap-3 max-lg:hidden">
-                <div className="flex -space-x-3">
-                  {thumbs.map((src) => (
-                    <Image
-                      key={src}
-                      src={src}
-                      alt=""
-                      width={80}
-                      height={80}
-                      sizes="40px"
-                      className="size-10 rounded-full border-2 border-canvas object-cover object-left-top"
-                    />
-                  ))}
-                </div>
-                <p className="text-sm text-ink/75">
-                  <span className="block font-bold text-ink">Díjmentes vázlatot kapsz</span>
-                  mielőtt bármit fizetnél
-                </p>
-              </div>
             </div>
           </div>
 

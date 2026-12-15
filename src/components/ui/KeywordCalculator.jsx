@@ -449,13 +449,13 @@ function Result({ result, clientValue, setClientValue, restart, gate }) {
         </div>
       </div>
 
-      {/* tölcsér fő lépése: hívás (vázlat csak utána) — lásd projektek/Social Media/tolcser.md */}
+      {/* tölcsér fő lépése: hívás — lásd projektek/Social Media/tolcser.md */}
       <div className="mt-6 flex flex-wrap items-center justify-between gap-5 rounded-2xl border border-accent/30 bg-accent/[0.07] p-6 md:p-8">
         <div className="max-w-xl">
           <h3 className="type-h4 font-bold">Mit jelent ez a te vállalkozásodnak?</h3>
           <p className="mt-1 text-base text-paper/70">
-            {booking.durationMin} percben átbeszéljük az eredményt, és ha van értelme, csinálok neked egy ingyenes
-            weboldal-vázlatot.
+            {booking.durationMin} percben átbeszéljük az eredményt, és hogy mit
+            lehet kihozni belőle.
           </p>
         </div>
         <BookingModal

@@ -7,21 +7,6 @@ export const problemPoints = [
   "Mobilon is gyors és gördülékeny",
 ];
 
-export const guarantees = [
-  {
-    title: ["3\u00a0hónap", "ingyen karbantartás"],
-    text: "Az átadás után sem maradsz egyedül.",
-  },
-  {
-    title: ["Díjmentes vázlat", "fizetés előtt"],
-    text: "Előbb látod az oldalad, csak utána döntesz.",
-  },
-  {
-    title: ["Minden", "mérve"],
-    text: "Csatolt analytics: látod, hány látogató jön, és hányan keresnek meg.",
-  },
-];
-
 export const services = [
   {
     title: "Teljes csomag, egy kézben",
@@ -76,7 +61,7 @@ export const benefits = [
   {
     icon: "server",
     title: "Hosting és karbantartás",
-    text: "Én szolgálom ki az oldalt, és frissítem, ha kell. Az első 3\u00a0hónap díjmentes.",
+    text: "Én szolgálom ki az oldalt, és frissítem, ha kell.",
   },
 ];
 
@@ -85,11 +70,7 @@ export const benefits = [
 export const faq = [
   {
     q: "Mennyibe kerül egy weboldal?",
-    a: "A terjedelemtől és a funkcióktól függ. A díjmentes vázlat után pontos, fix árajánlatot kapsz. Alanyi adómentes vagyok, így ÁFA nem kerül rá.",
-  },
-  {
-    q: "Tényleg díjmentes a vázlat? Mire kötelez?",
-    a: "Igen, díjmentes, és semmire nem kötelez. Megnézed, és ha tetszik, adok árajánlatot. Ha nem, nincs vele több dolgod.",
+    a: "A terjedelemtől és a funkcióktól függ. Az első egyeztetés után írásos árajánlatot kapsz. Alanyi adómentes vagyok, így ÁFA nem kerül rá.",
   },
   {
     q: "Mit kell nekem csinálnom?",
@@ -101,7 +82,7 @@ export const faq = [
   },
   {
     q: "Mit tartalmaz a karbantartás?",
-    a: "Hosting, frissítések, kisebb módosítások (pl.\u00a0nyitvatartás, árak, képek cseréje), a Google Cégprofilod gondozása és egy havi rövid jelentés: hány látogatód volt, és hányan kerestek meg. Az első 3\u00a0hónap díjmentes, a karbantartás nem kötelező.",
+    a: "Hosting, frissítések, kisebb módosítások (pl.\u00a0nyitvatartás, árak, képek cseréje), a Google Cégprofilod gondozása és egy havi rövid jelentés: hány látogatód volt, és hányan kerestek meg. A karbantartás nem kötelező.",
   },
   {
     q: "Kell külön tárhelyet vennem?",
@@ -117,7 +98,7 @@ export const faq = [
   },
   {
     q: "Van már weboldalam. Azt is megújítod?",
-    a: "Igen. Megnézem a mostanit, és a vázlatban megmutatom, mit javítanék rajta, hogy könnyebben megtaláljanak és megkeressenek.",
+    a: "Igen. Megnézem a mostanit, és megmutatom, mit javítanék rajta, hogy könnyebben megtaláljanak és megkeressenek.",
   },
   {
     q: "Később módosíthatom az oldalt?",
