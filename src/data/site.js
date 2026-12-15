@@ -40,6 +40,5 @@ export const site = {
 export const navLinks = [
   { href: "/#munkaim", label: "Munkáim" },
   { href: "/#folyamat", label: "Folyamat" },
-  { href: "/#arak", label: "Árak" },
   { href: "/#gyik", label: "GYIK" },
 ];

@@ -36,11 +36,6 @@ export default function Footer() {
               </li>
             ))}
             <li>
-              <Link href="/weboldal-keszites-arak" className="transition hover:text-paper">
-                Weboldal készítés árak
-              </Link>
-            </li>
-            <li>
               <Link href={site.ctaHref} className="transition hover:text-paper">
                 Kapcsolat
               </Link>

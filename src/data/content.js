@@ -162,7 +162,7 @@ export const faq = [
   },
   {
     q: "Mit tartalmaz a karbantartás?",
-    a: "Hosting, frissítések, kisebb módosítások (pl.\u00a0nyitvatartás, árak, képek cseréje), a Google Cégprofilod gondozása és egy havi rövid jelentés: hány látogatód volt, és hányan kerestek meg. Havi 15\u00a0ezer\u00a0Ft – az első 3\u00a0hónap díjmentes. A karbantartás nem kötelező: nélküle az oldal üzemeltetése havi 3\u00a0ezer\u00a0Ft.",
+    a: "Hosting, frissítések, kisebb módosítások (pl.\u00a0nyitvatartás, árak, képek cseréje), a Google Cégprofilod gondozása és egy havi rövid jelentés: hány látogatód volt, és hányan kerestek meg. Az első 3\u00a0hónap díjmentes, a karbantartás nem kötelező.",
   },
   {
     q: "Kell külön tárhelyet vennem?",
