@@ -26,7 +26,7 @@ const instrumentSerif = Instrument_Serif({
 
 const homeTitle = `Weboldalkészítés Budapesten | ${site.brand} – Bognár Lehel`;
 const homeDescription =
-  "Egyedi, gyors weboldal budapesti vállalkozásoknak, ami érdeklődőt hoz. Díjmentes vázlat, átlátható ár, mérhető eredmény, 3 hónap ingyen karbantartás.";
+  "Egyedi, gyors weboldal budapesti vállalkozásoknak, Google- és AI-keresésre felkészítve. Díjmentes vázlat, átlátható ár, minden mérve, 3 hónap ingyen karbantartás.";
 
 // Alap metadata (főoldal). Aloldalak: pageMeta() a src/lib/seo.js-ből (saját canonical + OG).
 export const metadata = {

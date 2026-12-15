@@ -17,8 +17,8 @@ export const guarantees = [
     text: "Előbb látod az oldalad, csak utána döntesz.",
   },
   {
-    title: ["Mérhető", "eredmény"],
-    text: "Csatolt analytics: látod, mennyi érdeklődőt hoz.",
+    title: ["Minden", "mérve"],
+    text: "Csatolt analytics: látod, hány látogató jön, és hányan keresnek meg.",
   },
 ];
 
@@ -32,8 +32,8 @@ export const services = [
     text: "Nincs projektmenedzser, nincs junior, aki rajtad tanul. Budapesti, magyar nyelvű, közvetlen kapcsolat.",
   },
   {
-    title: "Megtérülő weboldal",
-    text: "Nem dicséretre tervezem, hanem érdeklődőkre. Az analytics feketén-fehéren megmutatja, mennyit hoz az oldalad.",
+    title: "Számokban látod",
+    text: "Nem dicséretre tervezem, hanem arra, hogy könnyű legyen megkeresni. Az analytics feketén-fehéren megmutatja, mi történik az oldaladon.",
   },
 ];
 
@@ -46,7 +46,7 @@ export const benefits = [
   {
     icon: "package",
     title: "Teljes csomag egy kézben",
-    text: "Szövegírás, design, fejlesztés, élesítés. Te csak a végeredményt látod – meg a beérkező hívásokat.",
+    text: "Szövegírás, design, fejlesztés, élesítés. Te csak a végeredményt látod.",
   },
   {
     icon: "bolt",
@@ -56,11 +56,11 @@ export const benefits = [
   {
     icon: "target",
     title: "Érdeklődőkre tervezve",
-    text: "Az oldal célja, hogy ügyfelet hozzon: jól látható elérhetőség, egyértelmű gombok, egyszerű kapcsolatfelvétel.",
+    text: "Úgy tervezem, hogy a látogatónak könnyű legyen megkeresni: jól látható elérhetőség, egyértelmű gombok, egyszerű kapcsolatfelvétel.",
   },
   {
     icon: "chart",
-    title: "Mérhető eredmény",
+    title: "Minden mérve",
     text: "Csatolt analytics: látod, hány látogató jött, honnan, és hányan vették fel veled a kapcsolatot.",
   },
   {
@@ -174,11 +174,11 @@ export const faq = [
   },
   {
     q: "Mit mutat az analytics?",
-    a: "Hány látogatód volt, honnan érkeztek (Google, Facebook, közvetlenül), és hányan vették fel veled a kapcsolatot. Számokban látod, mit hoz az oldal.",
+    a: "Hány látogatód volt, honnan érkeztek (Google, Facebook, közvetlenül), és hányan vették fel veled a kapcsolatot. Számokban látod, mi történik az oldaladon.",
   },
   {
     q: "Van már weboldalam. Azt is megújítod?",
-    a: "Igen. Megnézem a mostanit, és a vázlatban megmutatom, hogyan lehetne belőle ügyfelet hozó oldal.",
+    a: "Igen. Megnézem a mostanit, és a vázlatban megmutatom, mit javítanék rajta, hogy könnyebben megtaláljanak és megkeressenek.",
   },
   {
     q: "Később módosíthatom az oldalt?",

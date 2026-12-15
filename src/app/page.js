@@ -39,7 +39,7 @@ export default function Home() {
           <Projects />
           <Process />
           <Testimonials />
-          <Pricing />
+          {/* <Pricing /> */}
           <Faq />
           <ContactForm />
         </div>

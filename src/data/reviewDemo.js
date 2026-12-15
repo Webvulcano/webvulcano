@@ -164,7 +164,7 @@ export const benefits = [
   {
     stat: "Jobb",
     title: "helyezés a térképen",
-    text: "A friss, sok értékelés a Google-ben is előrébb visz — több hívás ugyanannyi munkával.",
+    text: "A friss, sok értékelés a Google térképes rangsorában is számít.",
   },
   {
     stat: "0 perc",
